@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 482,
+  "utc": "2026-11-28T20:46:16.169Z",
+  "payload": {
+    "tick": 2986,
+    "tick_frame": "2d29fa006007b750da87e0841cc6e37d31719824b2517016ff33c76f68edd987",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-11-28T20:46:16.169Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+          "Audible removes download option for purchased audiobooks",
+          "Gmail \"Send as\" ends January 2027"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Atari Homebrew Awards Cancelled",
+          "So, I rewrote my game in C3",
+          "A story about Minecraft, Bukkit, and the GPL (2020)"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Joe_Milton",
+          ".xxx",
+          "Ramayana:_Part_1",
+          "Deaths_in_2026"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "d1ccbe2441e8a42fa0f155e558ffa8895b1df36e13cbfcbc5ac116d278caba08",
+  "prev": "3cf17bfff181ffde025e78971ad7669247a524bd9353037d3b9505de994bd581",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "7ff2c4ebb25bbab9b560c06ed7fb551de09ac6da4aa7d8bb0cad5636431c25ad"
+}
