@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 484,
+  "utc": "2026-11-29T09:55:54.134Z",
+  "payload": {
+    "tick": 2988,
+    "tick_frame": "7eb3a83a70ec0e70bb8d77df394898e53fb9e33a2693ffc90cef1dac4e019668",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-11-29T09:55:54.134Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Attention Kmart shoppers – music played over the store PA",
+          "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+          "Optimizing Rustc's next trait solver"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Knuth: Moratorium on Bug Reports",
+          "Atari Homebrew Awards Cancelled",
+          "BugStage - Git web server and discussions board for single-maintainers"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Bronson_Reed",
+          "Wikipedia:Featured_pictures",
+          "Archaic_smile",
+          "Ramayana:_Part_1",
+          ".xxx"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "290685e4e0fa904acef3f3e0980f304b11db0abf17d93c478c9b97098b794cd9",
+  "prev": "1829d3b95c8a3d24084e2ef79b6cefdb40f31520a3d8cac39809e9916e20e667",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "72b4bd0e9fc007489c0a9ce6c73e49579a0c3dc2664177d51fdbf4d6b9182d59"
+}
