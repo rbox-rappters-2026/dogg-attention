@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 485,
+  "utc": "2026-11-29T18:35:04.449Z",
+  "payload": {
+    "tick": 2989,
+    "tick_frame": "0a3c0490020bf649f6f868388146d058e2c1d779870f1abda886aaf193dc25a4",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-11-29T18:35:04.449Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+          "If you want failover to work well, use it often",
+          "Microplastics in Household Dust"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Knuth: Moratorium on Bug Reports",
+          "I wrote a (free) book on Quantum Computing for Software Engineers",
+          "Would you reconsider your Tufte CSS sidenotes?"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Bronson_Reed",
+          "Wikipedia:Featured_pictures",
+          "Archaic_smile",
+          "Ramayana:_Part_1",
+          ".xxx"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "f64f9a430ed5b3a127f4e66ab71b5d34c21b21c5f5b2acc9fa0953c7970e0ba2",
+  "prev": "290685e4e0fa904acef3f3e0980f304b11db0abf17d93c478c9b97098b794cd9",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "1d696dbae9666c48a0f8f5c4faadc98a94c3ac0b7c53b05aa5719aa2e57ae277"
+}
