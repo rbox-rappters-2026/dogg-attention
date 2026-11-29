@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 483,
+  "utc": "2026-11-29T01:54:13.047Z",
+  "payload": {
+    "tick": 2987,
+    "tick_frame": "17e62eaf6ae0630cfe133709b33cc05c910a12a275c15c4f24008265352349bc",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-11-29T01:54:13.047Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "PocketBase has moved off GitHub",
+          "Audible removes download option for purchased audiobooks",
+          "Show HN: I made a tiny live replica of SFO"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Atari Homebrew Awards Cancelled",
+          "Knuth: Moratorium on Bug Reports",
+          "So, I rewrote my game in C3"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "1829d3b95c8a3d24084e2ef79b6cefdb40f31520a3d8cac39809e9916e20e667",
+  "prev": "d1ccbe2441e8a42fa0f155e558ffa8895b1df36e13cbfcbc5ac116d278caba08",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "13ad8273a2b7d66acc4ccf324961942e8faea3e2da4f1560b6d6922e4e1c459b"
+}
