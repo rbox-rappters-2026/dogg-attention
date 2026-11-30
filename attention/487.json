@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 487,
+  "utc": "2026-11-30T10:19:58.964Z",
+  "payload": {
+    "tick": 2991,
+    "tick_frame": "e7c024dd4a66dbfecb027f9c5d9e28d322043d1e85c52598520be6fc3a02520d",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-11-30T10:19:58.964Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Sudoku's Hidden Rule",
+          "The state of Rust allocators in 2026: stabilised",
+          "Post-quantum encryption adoption"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Post-quantum cryptography is breaking government censors",
+          "Why I can't sell you a €1 email inbox",
+          "Would you reconsider your Tufte CSS sidenotes?"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Mike_Love",
+          "Survivor_Series:_WarGames_(2026)",
+          "2026_Spanish_general_election",
+          "Ramayana:_Part_1"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "0840e2b20bde194d1ffcd3e4b411bf98dcc125b03564685b21eceb0da392a8b2",
+  "prev": "32013094467b45033e2eef1c8523af9f7dd7f8ac30ff1bd9965c9370a348be59",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "4a95f30e395d3dae364aad0dd0f39310a4237c3271982d2fa6a1cf304bc7a887"
+}
