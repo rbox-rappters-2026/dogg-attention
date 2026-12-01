@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 489,
+  "utc": "2026-12-01T14:46:34.893Z",
+  "payload": {
+    "tick": 2993,
+    "tick_frame": "84aab58f5c44dcacc435455435f3492fc01275d5a53f17acf914ed940df3ed26",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-01T14:46:34.893Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Advent of Code 2026",
+          "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+          "Show HN: A GUI for polishing the text your coding agent writes"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Roc version 0.1.0, eight years in the making",
+          "“…and the proof is checked in Lean”",
+          "Now It Can Be Told"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "1c34dfa265d71d6abc90095b2f67a762e309ae5b44748a9c600cf6b5a9544cb3",
+  "prev": "f262f874d2ebfd529ca180e91717c214005e32feb9dec552728fbf2d119f77b5",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "8b8b3ee501d8422aa03b0cb7f27de3c1bf59d804cfb1160a0349a1c25a927f42"
+}
