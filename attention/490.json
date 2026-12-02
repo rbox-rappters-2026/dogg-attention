@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 490,
+  "utc": "2026-12-02T12:55:48.046Z",
+  "payload": {
+    "tick": 2994,
+    "tick_frame": "63a889023813e466395a164ad5d7d01c8c65f5608bb36e9f78f353296d74ebe7",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-02T12:55:48.046Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+          "The Bitter Lesson Ate Your AI Factory",
+          "Amazon Ergo: A fast, cost-effective open-weights model"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "The Big List of Slop",
+          "Take care redacting WebP images",
+          "Tecolot - Native terminal for macOS"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "404.php",
+          "AMGTV",
+          "Bar_bet",
+          "Proyecto_40",
+          "Dolly_Parton"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "de197bba0c038bfc0802d6e8f6bb0685607bafad65d6cdf9e7cd3e412b52f79d",
+  "prev": "1c34dfa265d71d6abc90095b2f67a762e309ae5b44748a9c600cf6b5a9544cb3",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "86976ac3bc95f212c3964708909c2e386aa4e261b27b14a667ca92c72df247ed"
+}
