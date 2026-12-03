@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 491,
+  "utc": "2026-12-03T15:42:00.463Z",
+  "payload": {
+    "tick": 2995,
+    "tick_frame": "af134d0aef67bd69281a9d1bd29d1152ef83863398c486071fae6a00577a15f0",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-03T15:42:00.463Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Stop It. Just Stop It",
+          "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+          "Cloudflare will be fully post-quantum in 2027"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "NixOS 26.11 released",
+          "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
+          "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Warren_Buffett",
+          "Michael_Caine",
+          "Wikipedia:Featured_pictures",
+          "Shakira_Caine",
+          "Michael_Caine_filmography"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "cfc50fd4b94feeea587e4842899384ce87a5e3ddf6e423978e88f581afdc3454",
+  "prev": "de197bba0c038bfc0802d6e8f6bb0685607bafad65d6cdf9e7cd3e412b52f79d",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "170d2bb06b550d14e54ad3d4ca67f60d1b3afd4d45d8e7d650778bfd45992d6d"
+}
