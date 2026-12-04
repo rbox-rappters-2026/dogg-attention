@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 492,
+  "utc": "2026-12-04T08:52:58.282Z",
+  "payload": {
+    "tick": 2996,
+    "tick_frame": "cedc2626996ff65b3156450fc3c7f73efffba67d12888a6d98b9444b5720e080",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-04T08:52:58.282Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Intellectual Debt After Generative AI",
+          "Keeping HTTPS Connections Safe in Chrome",
+          "I quit big tech to build with AI"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Rex is now available to everyone",
+          "1.1.1.1 is a palindrome",
+          "NixOS 26.11 released"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Warren_Buffett",
+          "Michael_Caine",
+          "Prairie_madness",
+          "Chi_McBride"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "d55388cd1e947fa250823dea32fae3b12cc7e53a56639afd01e8b5a1f92377f9",
+  "prev": "cfc50fd4b94feeea587e4842899384ce87a5e3ddf6e423978e88f581afdc3454",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "aa32e4b656046b7f930b0c1ad1e8d4462c81b0879f16eba9b68e0ddb92be17b4"
+}
