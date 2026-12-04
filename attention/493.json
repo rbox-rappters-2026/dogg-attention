@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 493,
+  "utc": "2026-12-04T17:45:14.968Z",
+  "payload": {
+    "tick": 2997,
+    "tick_frame": "3e295ae449594be6fe252017cf28275b9b922aa615cd4433f6fa6b815c2ae627",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-04T17:45:14.968Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+          "I pen plotted secp256k1 (Bitcoin's elliptic curve)"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "An OS with no threads - The Actor Model",
+          "Rex is now available to everyone",
+          "Wax: A User-Friendly Syntax for WebAssembly"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Warren_Buffett",
+          "Michael_Caine",
+          "Prairie_madness",
+          "Chi_McBride"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "d273e024dab345c78a6b8563ec204a7e92c05eb21adcd371673f5e329e426095",
+  "prev": "d55388cd1e947fa250823dea32fae3b12cc7e53a56639afd01e8b5a1f92377f9",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "b9bf8ac659c9fd83fbd5adc356eba074bd66fb0709baa1a01bd33f29cda53365"
+}
