@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 495,
+  "utc": "2026-12-05T08:49:57.119Z",
+  "payload": {
+    "tick": 2999,
+    "tick_frame": "41da6099675c885a001ef2525fecd0e1683b7b8300da471f4b04ea0c95c6d707",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-05T08:49:57.119Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "My OpenAI Dot made a discovery without me asking",
+          "Google Play Integrity locks out alternative operating systems",
+          "BetterSPICE is a free, open-source SPICE circuit simulator"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Post-Quantum GitHub SSH",
+          "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+          "An OS with no threads - The Actor Model"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Warren_Buffett",
+          "Michael_Caine",
+          "Jensen_Huang",
+          "Maatrubhumi:_May_War_Rest_in_Peace"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "e8ebb6b9884684be5ddf2404ef172afdb860f64302915e6a2c3cc2f01f25a7d0",
+  "prev": "725f2f609124a5ac1a291255702f4940be4fe9a556e80fdfd36f3f156bc56852",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "10991415406942b080e9592495cc3f0a09324680688947b5abcbfc93733ed0c3"
+}
