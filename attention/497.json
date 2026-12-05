@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 497,
+  "utc": "2026-12-05T23:53:17.872Z",
+  "payload": {
+    "tick": 3001,
+    "tick_frame": "7b555616fc319ff60954b1d6384c09a71272e31cbf99f7a2c94b818e82e205e3",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-05T23:53:17.872Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "OpenBridge, a modern standard for industrial UIs",
+          "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "My second-hand 5G router came with a Tailscale backdoor named after me",
+          "Software purpose built for Nix",
+          "Snapshot tests in Gleam: smarter testing, less work"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Warren_Buffett",
+          "Michael_Caine",
+          "Jensen_Huang",
+          "Maatrubhumi:_May_War_Rest_in_Peace"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "102232b4055ca8a02bb510de02a517c138d85da76eef88f3031bda4f4a6fbda8",
+  "prev": "56c6b59d449385b5e79f035b1dcdeb6c50d501aefd8c8648e6d68ec09d90a788",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "4f8e15e2ed3c2e079b91f4337d545db05b3101f738a7dc6fa7bdc60a6cf5671f"
+}
