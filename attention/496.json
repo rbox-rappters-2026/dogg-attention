@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 496,
+  "utc": "2026-12-05T17:47:33.723Z",
+  "payload": {
+    "tick": 3000,
+    "tick_frame": "5c212ffc3cb3f633da714c69073ffaf4f1fd016a4140fff5dfaacb002184700f",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-05T17:47:33.723Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+          "Mistral Vibe: The coding agent for chonky codebases",
+          "Google Play Integrity locks out alternative operating systems"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "My second-hand 5G router came with a Tailscale backdoor named after me",
+          "Post-Quantum GitHub SSH",
+          "Software purpose built for Nix"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Warren_Buffett",
+          "Michael_Caine",
+          "Jensen_Huang",
+          "Maatrubhumi:_May_War_Rest_in_Peace"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "56c6b59d449385b5e79f035b1dcdeb6c50d501aefd8c8648e6d68ec09d90a788",
+  "prev": "e8ebb6b9884684be5ddf2404ef172afdb860f64302915e6a2c3cc2f01f25a7d0",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "ce7b9049a2c1a821777cce020cf82104f4d44d7522edb0929d3f9d83158ac00b"
+}
