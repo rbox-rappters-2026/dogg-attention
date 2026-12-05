@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 494,
+  "utc": "2026-12-05T00:42:33.084Z",
+  "payload": {
+    "tick": 2998,
+    "tick_frame": "186a425c352bee13e627e9060c02b886a981a5660588e13bc3dadcb7c681cf65",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-05T00:42:33.084Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+          "Claude still falls for old jailbreak exploits"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Post-Quantum GitHub SSH",
+          "An OS with no threads - The Actor Model",
+          "Rex is now available to everyone"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "725f2f609124a5ac1a291255702f4940be4fe9a556e80fdfd36f3f156bc56852",
+  "prev": "d273e024dab345c78a6b8563ec204a7e92c05eb21adcd371673f5e329e426095",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "f2625ea71b20bf8dbf76c477111ef23761aa3953a406e683e555d1efa5e848cf"
+}
