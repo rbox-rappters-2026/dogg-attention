@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 498,
+  "utc": "2026-12-06T06:15:04.690Z",
+  "payload": {
+    "tick": 3002,
+    "tick_frame": "884783ad54087892b6b972c173486028a389c7fbd6eaf9e4f8cedde2ab6f87ff",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-06T06:15:04.690Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "My second-hand 5G router came with a Tailscale backdoor named after me",
+          "Minisign 2 is here",
+          "addEventListener discards duplicates"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Nidal_Hasan",
+          "Maatrubhumi:_May_War_Rest_in_Peace",
+          "Eetha",
+          "Michael_Caine"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "5d395bc8bd548e4d62c9b3e5657abccf93673c574ba20e74908e53c4c5d82415",
+  "prev": "102232b4055ca8a02bb510de02a517c138d85da76eef88f3031bda4f4a6fbda8",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "f7c9ab445fe11d77d2afc60579bd14fa938c72ed8299522c39cf8067c04c4c69"
+}
