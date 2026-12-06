@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 499,
+  "utc": "2026-12-06T15:53:29.388Z",
+  "payload": {
+    "tick": 3003,
+    "tick_frame": "04c8abe4a4bd038f760d569792102063fa86bd03a266ab4fd35b8bb77b096f9b",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-06T15:53:29.388Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Local models are good enough now",
+          "How Hot Are Mitochondria?",
+          "LLM UI Smells and How to Avoid Them"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "My second-hand 5G router came with a Tailscale backdoor named after me",
+          "Minisign 2 is here",
+          "Embedded Rust from Scratch"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Nidal_Hasan",
+          "Maatrubhumi:_May_War_Rest_in_Peace",
+          "Eetha",
+          "Michael_Caine"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "3f0a4d06a9283fc3326ce7eb3198a4385581540acaa43d2d67d74717ddcad56e",
+  "prev": "5d395bc8bd548e4d62c9b3e5657abccf93673c574ba20e74908e53c4c5d82415",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "ae973bfa3fc49c337d08e576540644e7f5112f29701ed37c8e0644615a08d721"
+}
