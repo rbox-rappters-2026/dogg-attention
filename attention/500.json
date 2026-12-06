@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 500,
+  "utc": "2026-12-06T22:39:48.824Z",
+  "payload": {
+    "tick": 3004,
+    "tick_frame": "6eec07e11e2130b16fd02abc0e630cd3cdf226f8bcbcd5a5db897ed05f93a4fd",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-06T22:39:48.824Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Making open-source models reliable research assistants for mathematicians",
+          "Show HN: German Enigma Machine Walkthrough",
+          "Cracking the cryptogram in a Zürich law firm's window"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "What are the filter / map / reduce of error handling?",
+          "Intel Xe3 vs Apple M2 bfloat16 gap",
+          "The Last Human Release of SQLite"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Nidal_Hasan",
+          "Maatrubhumi:_May_War_Rest_in_Peace",
+          "Eetha",
+          "Michael_Caine"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "5685ecbdef3e1559e53ec5dcb3e71ec04a278947ed4714cb225356489c36e741",
+  "prev": "3f0a4d06a9283fc3326ce7eb3198a4385581540acaa43d2d67d74717ddcad56e",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "566572842c780d80f7f2507c30d6b7ee01ac8b7a002cd448f64971ba6ebfae28"
+}
