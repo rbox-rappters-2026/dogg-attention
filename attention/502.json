@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 502,
+  "utc": "2026-12-07T15:59:06.270Z",
+  "payload": {
+    "tick": 3007,
+    "tick_frame": "1ede7384cfbbc46f6c5c34aa59a017c9412cbd10e3b9ec8e215a8e42be174e54",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-07T15:59:06.270Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Materia-UI: A Final Fantasy VII UI component library",
+          "RCE Exploit in TeamViewer",
+          "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Economics be damned",
+          "Yes, P-256 is probably cooked",
+          "Sans AI reads fine to AI. It doesn't read at all to me"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Nidal_Hasan",
+          "Marlyne_Barrett",
+          "Maatrubhumi:_May_War_Rest_in_Peace",
+          "Eetha"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "f14abc6f6f0291273152ceff97e029140de0c4bc184b6d3bb19a54bfdc60efb3",
+  "prev": "96e28b9092ebb6c5c11dd36262ae2701ee85446d21916d98e2e8bce026b0910f",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "eca62bf8a796602a47fd82c60413b8e0c1c723028542fe23b581d271abe7431f"
+}
