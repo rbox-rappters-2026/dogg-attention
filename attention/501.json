@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 501,
+  "utc": "2026-12-07T04:03:09.858Z",
+  "payload": {
+    "tick": 3005,
+    "tick_frame": "f0bcaccb5b693055ca0aab677a3e6b8974906b7f8875c888ca3a6c696b1fd5fd",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-07T04:03:09.858Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Anonymous Lean proof of resolution of singularities",
+          "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+          "Making open-source models reliable research assistants for mathematicians"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "The Last Human Release of SQLite",
+          "What are the filter / map / reduce of error handling?",
+          "Intel Xe3 vs Apple M2 bfloat16 gap"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Nidal_Hasan",
+          "Marlyne_Barrett",
+          "Maatrubhumi:_May_War_Rest_in_Peace",
+          "Eetha"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "96e28b9092ebb6c5c11dd36262ae2701ee85446d21916d98e2e8bce026b0910f",
+  "prev": "5685ecbdef3e1559e53ec5dcb3e71ec04a278947ed4714cb225356489c36e741",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "b3a96e6d105a1f8604820f912f88ca3c3ae7ce2e5e76e48a070ca5f71b5205b1"
+}
