@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 504,
+  "utc": "2026-12-08T16:21:38.517Z",
+  "payload": {
+    "tick": 3009,
+    "tick_frame": "977d74c0796f701af87217cdf19ac9ce3f395a1520d12d40d65975ecb77f8fd8",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-08T16:21:38.517Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Security Update Regarding HashiCorp CI Systems",
+          "Donald Knuth, Near the End",
+          "Updates to R2 Pricing in 2027"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "New paper draft: “Joining Forces: Toward a Unified Account of LVars and CRDTs\"",
+          "Comparing filesystem performance in virtual machines",
+          "[Feedback Requested] Proposed Curriculum for Think Distributed Systems Summer School; Prov"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Killing_of_Jacky_Jie_Cai_Liang",
+          "Eetha",
+          "Ramayana_(2026_film)",
+          "Deaths_in_2026"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "0446a68450b663eb67c801ab7014acc58060518e5a86b86fa8481a972d2f614e",
+  "prev": "e58649e5cf3da3613d4eae1f2fce5d28ec1b2660823d06102b6feea96d821eaf",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "440f5bc906820f9c7cff123f41f04a9758fdbb3ae34a212cc31acee87b71bd5b"
+}
