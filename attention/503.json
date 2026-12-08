@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 503,
+  "utc": "2026-12-08T04:55:53.967Z",
+  "payload": {
+    "tick": 3008,
+    "tick_frame": "0532f8f0cf790f496ff178cc0875047026a917f4427d93fbf1786446ce36ff05",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-08T04:55:53.967Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+          "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+          "Thank You HN: Six Years of Mathematics"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Sans AI reads fine to AI. It doesn't read at all to me",
+          "The Tech Stack for My First Book",
+          "Document Everything"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Killing_of_Jacky_Jie_Cai_Liang",
+          "Eetha",
+          "Ramayana_(2026_film)",
+          "Deaths_in_2026"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "e58649e5cf3da3613d4eae1f2fce5d28ec1b2660823d06102b6feea96d821eaf",
+  "prev": "f14abc6f6f0291273152ceff97e029140de0c4bc184b6d3bb19a54bfdc60efb3",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "2342d5c3b7841866de79dd89c7804f00b7a574468e30350509c705f2c8cd081c"
+}
