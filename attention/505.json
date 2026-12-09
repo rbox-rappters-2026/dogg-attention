@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 505,
+  "utc": "2026-12-09T02:00:23.414Z",
+  "payload": {
+    "tick": 3010,
+    "tick_frame": "d222cd82503da823c2243ad5b5c504f1574978251df774c54223fc4599ba9dae",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-09T02:00:23.414Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Nano Banana 3",
+          "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+          "Vega"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Zig, C, Rust and Go: Which One for Which Job",
+          "Formatting code blocks in HTML",
+          "Who compiled the compiler? Verifying the OCaml bootstrap"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "d8017874d95f635d958990cd88fa13b7e4604f92cb223341b24be17f1af16595",
+  "prev": "0446a68450b663eb67c801ab7014acc58060518e5a86b86fa8481a972d2f614e",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "f21f4f64ed4345f05665a4ff4e515ba2edc1c59424e1184b77c6b77786e16ad9"
+}
