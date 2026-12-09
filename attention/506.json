@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 506,
+  "utc": "2026-12-09T15:17:09.212Z",
+  "payload": {
+    "tick": 3011,
+    "tick_frame": "2a82d6323e69edfc51704a2593d186afb27d288b1a1d49bc6e593bb8384f68e4",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-09T15:17:09.212Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Anneal – Formal verification for Rust programs in Lean 4",
+          "Kodak Revives Microfilm for Long-Term Records Preservation",
+          "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Goldilocks and Elliptic Curve Cryptography",
+          "Making rustc faster with TPDE",
+          "What is your personal infosec setup?"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Primitive_accumulation",
+          "Frank_Miller",
+          "Killing_of_Jacky_Jie_Cai_Liang",
+          "Alexandria_Ocasio-Cortez"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "be88526cc5ca22b1b7362926f09410d98735745b606fb09c49fb9a717ad4c6e1",
+  "prev": "d8017874d95f635d958990cd88fa13b7e4604f92cb223341b24be17f1af16595",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "8052f2a8c5792ff4b0f839591db48cece48098c868e811e56595200af9fa2354"
+}
