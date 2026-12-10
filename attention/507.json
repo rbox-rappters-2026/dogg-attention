@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 507,
+  "utc": "2026-12-10T05:52:46.554Z",
+  "payload": {
+    "tick": 3012,
+    "tick_frame": "9f6c58926c5f9d7b26ca9f1a0c53ef6dd31a4764b6da3af5c0c5ba25c1c3e8d3",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-10T05:52:46.554Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+          "The internet needs new locks. Don't let NSA pick them",
+          "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Proofs for free",
+          "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
+          "What is your personal infosec setup?"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "2c49127cb44470edccad431d3a76a1117ef94d07a12836efaefef40143a0b746",
+  "prev": "be88526cc5ca22b1b7362926f09410d98735745b606fb09c49fb9a717ad4c6e1",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "e22bd5b57c4c7a79df8a9073edc5a33e814043454f4d2cdd0dffca01078f2e17"
+}
