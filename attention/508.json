@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 508,
+  "utc": "2026-12-10T22:04:10.464Z",
+  "payload": {
+    "tick": 3013,
+    "tick_frame": "da557bbed918b95e5ca83000bcb0b927cd48bf4e20627a2f83c1b69b47fd4a51",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-10T22:04:10.464Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Worst. Car Rental. Ever.",
+          "GitLab Pushes a Prompt Injection to Every Instance",
+          "Gemini Transcribe 1"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+          "libexpat and Sorona.xyz are not on the same team",
+          "Unpatched critical vulnerabilities in orjson"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Alan_Jackson",
+          "Killing_of_Jacky_Jie_Cai_Liang",
+          ".xxx",
+          "Alexandria_Ocasio-Cortez"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "c3f5196269f37604aa5db0b19f88447ea343102a6a202a833753f613831b36f4",
+  "prev": "2c49127cb44470edccad431d3a76a1117ef94d07a12836efaefef40143a0b746",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "210b58b3e530959437e6bc8493154989f7a1b244154cbdb351ad584eb02bf49f"
+}
