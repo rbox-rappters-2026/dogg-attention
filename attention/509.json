@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 509,
+  "utc": "2026-12-11T11:41:47.485Z",
+  "payload": {
+    "tick": 3014,
+    "tick_frame": "91ccaf8ca58f2ab1d4a67351b6471dd8f976e00eb8d3fbde2331a775bb87cc69",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-11T11:41:47.485Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+          "Is your son an open source AI hacker?",
+          "DeepSeek weighs $250B IPO, filing by February"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "A 10x faster Hebrew Date algorithm",
+          "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+          "GitLab Pushes a Prompt Injection to Every Instance"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Eamonn_Holmes",
+          "Gadi_Eisenkot",
+          "Don_McLean",
+          "Killing_of_Jacky_Jie_Cai_Liang"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "dcdd76ed35b0569c55a498a18401c7149dffe55c6f9baa2fcd496317c90091af",
+  "prev": "c3f5196269f37604aa5db0b19f88447ea343102a6a202a833753f613831b36f4",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "4d6f7cd34f8bec04ad0f00f70de3828a789a37be336baf2b9be5e10c6b084711"
+}
