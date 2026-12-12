@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 511,
+  "utc": "2026-12-12T20:57:34.273Z",
+  "payload": {
+    "tick": 3016,
+    "tick_frame": "4edc541c486d40956a91f3244b3399a11fbf8ccf06c2c9f144bd60e82e8f2763",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-12T20:57:34.272Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "The abc conjecture [pdf]",
+          "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+          "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "jank is being renamed to ClojureNative",
+          "Hundreds of papers report randomly generated numbers as data",
+          "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and bey"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Ramayana:_Part_1",
+          "Stacy_Keach",
+          "Wikipedia:Featured_pictures",
+          "Jensen_Huang",
+          "David_Walliams"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "f316283dba3769b43cb2fb8ad3543e56d0e30d19d672ca7c2a651a4d8f3d362e",
+  "prev": "07cb8a1d9333acc576b20a1f048af221363647f7442c80c48b7c159906915793",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "248029dfb410569c59e09bf9cec79c3222baaec2d9810ebfd62f68025c9d618e"
+}
