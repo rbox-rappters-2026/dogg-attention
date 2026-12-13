@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 512,
+  "utc": "2026-12-13T09:01:48.325Z",
+  "payload": {
+    "tick": 3017,
+    "tick_frame": "7a307047617d181950aa90b608211ba5caec3e503b477681c1ebfd5e44482b5e",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-13T09:01:48.325Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Memory safe C and C++, checked at compile time",
+          "I found re-used images in Alzheimer's papers",
+          "The extended Riemann hypothesis"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "We can do better than realloc",
+          "JXL Art Gallery – JPEG XL",
+          "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and bey"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Anthony_Joshua",
+          "Tyson_Fury",
+          "Killing_of_JonBenét_Ramsey",
+          "Martin_Bakole"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "fe6917bb7e91c8e726ef2525673162d2cada83a1a3b554a383e5399e837487e6",
+  "prev": "f316283dba3769b43cb2fb8ad3543e56d0e30d19d672ca7c2a651a4d8f3d362e",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "1bbd68119147abeb9f1f532b4823118a723bfe9fcfb7602af1c23ba544dfa49a"
+}
