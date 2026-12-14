@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 514,
+  "utc": "2026-12-14T16:08:18.387Z",
+  "payload": {
+    "tick": 3019,
+    "tick_frame": "e87bc11ab76ab65482154faca3a9c37e04ca678f97cb33fe7a928324314fe617",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-14T16:08:18.387Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+          "DeepSeek-v4.1-Flash-1214",
+          "Algorithmic Wage Experiments Destabilize Nursing"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "No home",
+          "A Language For Nobody",
+          "Let's Code Like It's 1995"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Lee_Majors",
+          "Wikipedia:Featured_pictures",
+          "Killing_of_JonBenét_Ramsey",
+          "UFC_335",
+          ".xxx"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "51df94dab6177a961711c55143e114a28f425dbcf182bc5cfa20fded49d12860",
+  "prev": "3741d65a437a30a6713156cd75c154242b2d5a877734f005db84a4b3ff1d6270",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "c2dffb373c2cffc2a0024feb81919ed868be4046a888e6db56a3e1d8882dbb69"
+}
