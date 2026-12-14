@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 513,
+  "utc": "2026-12-14T01:14:44.671Z",
+  "payload": {
+    "tick": 3018,
+    "tick_frame": "cc5ce8906ff26d438cc8ee6e8a3ced892b0d8a06b8cf1d222829f8eea4740eb7",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-14T01:14:44.671Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "Why I Am Leaving Canonical",
+          "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "And now we are Rust",
+          "Stop the STOP CSAM Act",
+          "Multiple Return Values, Without Boxing"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "3741d65a437a30a6713156cd75c154242b2d5a877734f005db84a4b3ff1d6270",
+  "prev": "fe6917bb7e91c8e726ef2525673162d2cada83a1a3b554a383e5399e837487e6",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "2db0f3b517fbe0a997123edd224da62676fda596dfb85d08c6768ef4d6e351fd"
+}
