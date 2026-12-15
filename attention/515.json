@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 515,
+  "utc": "2026-12-15T12:55:43.305Z",
+  "payload": {
+    "tick": 3020,
+    "tick_frame": "722a42b9f352401dfc33c6901d7fec8777909c0072a3b7ecc58db88f4bb5e094",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-15T12:55:43.305Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Principles of Loop Engineering",
+          "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "Skydive"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Go Contributions in the LLM Era",
+          "The Apparent End Of The Road For Oracle VirtualBox",
+          "No home"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          "Lee_Majors",
+          "Killing_of_JonBenét_Ramsey",
+          "Avengers:_Doomsday",
+          ".xxx"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "17538e3a96c5a05e89801ccef55a20711e0c287f6ae0d54caad955a210b640aa",
+  "prev": "51df94dab6177a961711c55143e114a28f425dbcf182bc5cfa20fded49d12860",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "5f9194eab022353dc7c7a425923c9560ffe29a8aa59f3270330611c7e897ed05"
+}
