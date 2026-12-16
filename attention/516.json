@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 516,
+  "utc": "2026-12-16T06:22:45.027Z",
+  "payload": {
+    "tick": 3021,
+    "tick_frame": "55110b74a394cbf0626bdf60dfce8fc8feb09321fd80cc4261baffdcfd52b3d1",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-16T06:22:45.027Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+          "Researcher releases iOS zero-day after no response from Apple",
+          "AI attack tools are making margin calls on tech debt"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "MNT Research: AI Policy",
+          "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
+          "The Apparent End Of The Road For Oracle VirtualBox"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          "Killing_of_JonBenét_Ramsey",
+          ".xxx",
+          "Deaths_in_2026"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "1fd44fed891593fe91e6556800070f8b3deb283fd14efdd504b02ec8ad1288d9",
+  "prev": "17538e3a96c5a05e89801ccef55a20711e0c287f6ae0d54caad955a210b640aa",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "9f1c9ff50e5c5ef1cc810900dc4cebf67daaee6e0638619f16ee1693beefc1c3"
+}
