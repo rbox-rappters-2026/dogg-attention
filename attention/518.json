@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 518,
+  "utc": "2026-12-16T23:31:14.835Z",
+  "payload": {
+    "tick": 3023,
+    "tick_frame": "b7bee0fe06808a7e0833013b0907647f8547d6e3ce78d4a466bc0c536ced7407",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-16T23:31:14.835Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "The end of Anna's Archive",
+          "Own Your Phone Initiative",
+          "Gemini Live 1 and Gemini Live Duplex 1"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Some final thoughts for the students in my grad PL class",
+          "Internet Friends",
+          "Feed readers have design issues"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          "Killing_of_JonBenét_Ramsey",
+          ".xxx",
+          "Deaths_in_2026"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "390669152039dd1c1d71552a1cd9ef6131e5817b1ae0e54f7c293307a321d36c",
+  "prev": "91aed8106f27e5d2b38e5e14973a0be77c506ff621592ae7858a0d1c212968d1",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "f0d4990b5c20e101485ab895ee837356cd09d6cbdf7e0288b8eee508c7fb71b9"
+}
