@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 517,
+  "utc": "2026-12-16T17:28:43.758Z",
+  "payload": {
+    "tick": 3022,
+    "tick_frame": "263b493a9519768f041482c1ea3ed1323926266c481cb34e1462834b7b8ef10b",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-16T17:28:43.758Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Gemini Titanium",
+          "Allstate has been attacked almost continuously by AI tools",
+          "Micron and Apple expand partnership with American-made memory"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Even old CPUs are fast. Stop assuming cryptography is expensive",
+          "MNT Research: AI Policy",
+          "Some final thoughts for the students in my grad PL class"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          "Killing_of_JonBenét_Ramsey",
+          ".xxx",
+          "Deaths_in_2026"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "91aed8106f27e5d2b38e5e14973a0be77c506ff621592ae7858a0d1c212968d1",
+  "prev": "1fd44fed891593fe91e6556800070f8b3deb283fd14efdd504b02ec8ad1288d9",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "fcea03190c827b4e634e063a7548801ab1e3b3270253b891ea18eeed8b1f39c7"
+}
