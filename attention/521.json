@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 521,
+  "utc": "2026-12-17T17:43:48.471Z",
+  "payload": {
+    "tick": 3026,
+    "tick_frame": "a0f086555485c29e0b10e1978b13ff9f999282d2d78146b76d77fe98701c8d21",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-17T17:43:48.471Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Bill C-22's passage is a generational mistake",
+          "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+          "Mistral 5 Flash and Nano"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Internet Friends",
+          "Feed readers have design issues",
+          "The end of Anna's Archive"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          "Ah_Meng",
+          ".xxx",
+          "Killing_of_JonBenét_Ramsey"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "5ad1110125d0199af4f58c6ac4c040456edbc105bb5340a992a9be6239657191",
+  "prev": "2aebb489ec00565b157bdc1f86040b0e80857dfca44e780848ae29ca875f6866",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "b49ab395356f85e3fd52ab77e2fb9c129b708f9287e7714fa57775b5af992225"
+}
