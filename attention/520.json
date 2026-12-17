@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 520,
+  "utc": "2026-12-17T11:30:16.388Z",
+  "payload": {
+    "tick": 3025,
+    "tick_frame": "6ddf767a6938d30e58203368e309e3e338ac98f2e8400d91863520c136f64979",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-17T11:30:16.388Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "The end of Anna's Archive",
+          "Opus5.5 safeguards trigger when asking about Huawei GPU and local models"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Internet Friends",
+          "Feed readers have design issues",
+          "The end of Anna's Archive"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          "Ah_Meng",
+          ".xxx",
+          "Killing_of_JonBenét_Ramsey"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "2aebb489ec00565b157bdc1f86040b0e80857dfca44e780848ae29ca875f6866",
+  "prev": "d6109d83d7648510eefee5629e81e9d639f95dcf09cbaa7b6565668b20f1c675",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "4b0777b20a65cb1da7cef1544d85e7a7e27efb57a87cfea241d373c90702eb5d"
+}
