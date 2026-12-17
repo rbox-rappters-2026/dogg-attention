@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 519,
+  "utc": "2026-12-17T04:56:04.846Z",
+  "payload": {
+    "tick": 3024,
+    "tick_frame": "a2d82b76018c65130eb3bc865ae5659eafeebeb517659725d1a56552003e474a",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-17T04:56:04.846Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "The end of Anna's Archive",
+          "Own Your Phone"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Internet Friends",
+          "Feed readers have design issues",
+          "Some final thoughts for the students in my grad PL class"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          "Ah_Meng",
+          ".xxx",
+          "Killing_of_JonBenét_Ramsey"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "d6109d83d7648510eefee5629e81e9d639f95dcf09cbaa7b6565668b20f1c675",
+  "prev": "390669152039dd1c1d71552a1cd9ef6131e5817b1ae0e54f7c293307a321d36c",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "9f8c1be715c248333ae31b9d0b34755672641160354a1f1affaf39dd1561cb13"
+}
