@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 522,
+  "utc": "2026-12-17T21:51:06.023Z",
+  "payload": {
+    "tick": 3027,
+    "tick_frame": "051ebe647a917bd5bd0ec76c9d9461d8c98c7848b02d8e6f96bb08596adc64d0",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-17T21:51:06.023Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Mistral 5 Nano and Flash",
+          "Bill C-22's passage is a generational mistake",
+          "9.6 CVE in RedHat's Keycloak actively being exploited"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Magnolia, a free post-quantum CA operated in Europe",
+          "Internet Friends",
+          "Introducing HTC, The Haskell Typechecker"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          "Ah_Meng",
+          ".xxx",
+          "Killing_of_JonBenét_Ramsey"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "1dd176c4e96c29bd4670888b6bcc27722527afd0b5786325360501a71fea992b",
+  "prev": "5ad1110125d0199af4f58c6ac4c040456edbc105bb5340a992a9be6239657191",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "0f47f0f9ae81d3b4adbda425d02db3699b1e46c47523d8acb53cd5d4560e1be7"
+}
