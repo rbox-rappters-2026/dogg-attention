@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 524,
+  "utc": "2026-12-18T06:58:47.272Z",
+  "payload": {
+    "tick": 3029,
+    "tick_frame": "45efc73e5a0ae5ee874eb017c8af20c93fad8be64ab6452b2696fe36cf7eb2d9",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-18T06:58:47.272Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "The Hacker News community in your city",
+          "Mistral 5 Nano and Flash",
+          "Open-source ~30 MB Go alternative to OpenAI Skydive"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Magnolia, a free post-quantum CA operated in Europe",
+          "Former VirtualBox Developers Looking At Creating A Fork",
+          "Introducing HTC, The Haskell Typechecker"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          ".xxx",
+          "Avengers:_Secret_Wars",
+          "Anna's_Archive"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "5d59b65b46464b277fc91dfef36142208ba77211312e4d77d585f2d661e06340",
+  "prev": "d95015a8d6100cc65c2d3523fc9ce1b4035f55fe7ff617e9b875d4c3130a870f",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "28733ab60ed40d8a5c1e845caab1e1f9e09394ff4207d78215b79810d446bf1e"
+}
