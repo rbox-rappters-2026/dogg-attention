@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 525,
+  "utc": "2026-12-18T13:44:45.792Z",
+  "payload": {
+    "tick": 3030,
+    "tick_frame": "383b6a108f808e756a89c9f603537f1d99b63d8913727182375b5b1b820cb389",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-18T13:44:45.792Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Show HN: Everything Is Shit Now",
+          "IP address retention by ISPs approved in Germany",
+          "Lies, Damned Lies, and AI Benchmarks"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Magnolia, a free post-quantum CA operated in Europe",
+          "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal M",
+          "8 years with Gleam"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          ".xxx",
+          "Avengers:_Secret_Wars",
+          "Anna's_Archive"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "3e80f924354296081bb1afcf6b327215628a483a5f8143ffd00cc7914664ee25",
+  "prev": "5d59b65b46464b277fc91dfef36142208ba77211312e4d77d585f2d661e06340",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "ce46d34327d282447c954d12b40834e21ca8ea804dc3f8169af6adcab83c0998"
+}
