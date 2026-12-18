@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 526,
+  "utc": "2026-12-18T18:40:03.604Z",
+  "payload": {
+    "tick": 3031,
+    "tick_frame": "bae651378fc7744d01f08ec3c45ba2b35e8ebfca9d026334588d73471cac792d",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-18T18:40:03.604Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Anna's Archive Torrent Swarm Triage",
+          "Long Live Anna's Archive",
+          "GPT‑Live‑1.2 with full-duplex video"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "The irony behind Anna's Archive shutdown",
+          "The ADHD simulator",
+          "Magnolia, a free post-quantum CA operated in Europe"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          ".xxx",
+          "Avengers:_Secret_Wars",
+          "Anna's_Archive"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "05e04dc6497dc0072e38f1a3c13561b4de43d8f7500df77da51d83982bdd8433",
+  "prev": "3e80f924354296081bb1afcf6b327215628a483a5f8143ffd00cc7914664ee25",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "2e9b347fb0073d0d760344e068d8698b215e786b34a94a522c5794a9c3893dbb"
+}
