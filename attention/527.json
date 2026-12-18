@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 527,
+  "utc": "2026-12-18T22:38:57.187Z",
+  "payload": {
+    "tick": 3032,
+    "tick_frame": "18ffbf3b70156674b92eb1d4b44ba86126897c49e1f0d6de07fdbd1e5d0f0fc3",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-18T22:38:57.187Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Anna's Archive Torrent Swarm Triage",
+          "Muse Glimmer 30B",
+          "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "The irony behind Anna's Archive shutdown",
+          "The ADHD simulator",
+          "Magnolia, a free post-quantum CA operated in Europe"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          ".xxx",
+          "Avengers:_Secret_Wars",
+          "Anna's_Archive"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "d003b97cd16bd0100de8d9c21b7dd3cbb2a62fcf29a6e1b17c41a1e389098384",
+  "prev": "05e04dc6497dc0072e38f1a3c13561b4de43d8f7500df77da51d83982bdd8433",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "439f2543408e194721424bc2335d379a1448b961a65abfa7451ab25473ea224c"
+}
