@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 523,
+  "utc": "2026-12-18T01:15:22.895Z",
+  "payload": {
+    "tick": 3028,
+    "tick_frame": "9b2d44bd4356c9352318dc92cae4c301fd00f287122c13c673d29347f9640f85",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-18T01:15:22.895Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Mistral 5 Nano and Flash",
+          "Bill C-22's passage is a generational mistake",
+          "Keycloak authentication bypass/account takeover vulnerability"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Magnolia, a free post-quantum CA operated in Europe",
+          "Former VirtualBox Developers Looking At Creating A Fork",
+          "Internet Friends"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "d95015a8d6100cc65c2d3523fc9ce1b4035f55fe7ff617e9b875d4c3130a870f",
+  "prev": "1dd176c4e96c29bd4670888b6bcc27722527afd0b5786325360501a71fea992b",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "271846ef540e63f78aa8c897e6a69ee332ec428a9d636a4d68c4293d34a90cfb"
+}
