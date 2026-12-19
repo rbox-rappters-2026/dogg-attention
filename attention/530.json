@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 530,
+  "utc": "2026-12-19T13:53:58.793Z",
+  "payload": {
+    "tick": 3035,
+    "tick_frame": "6b29060e349df2216e9e2a697acc5165c1bf7b91559f57db9b431fc4c2dee545",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-19T13:53:58.793Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+          "Anna's Archive Torrent Swarm Triage",
+          "What Happened to 3dfx"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "What code looks like when you're blind",
+          "Three bugs in Anthropic's verified Rattle parser",
+          "The irony behind Anna's Archive shutdown"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          ".xxx",
+          "Dune:_Part_Three",
+          "Avengers:_Secret_Wars"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "ddc43b05e179f8d26d22456df91a6ea8626e2627ddd558cc472c9e78f4842a18",
+  "prev": "324560d8ee0031710afec90ffbb61c34e7813fade9145ff44d4a44b3f159b6c0",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "2adb8fd7f15d48862a034322d8d2b3fbe49c09301a145ecd06e75a908e44d790"
+}
