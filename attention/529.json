@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 529,
+  "utc": "2026-12-19T07:31:39.407Z",
+  "payload": {
+    "tick": 3034,
+    "tick_frame": "ae5c9c216b83ba5d8168d58610bb767dacc55f4e55bf0573a611f36d26dd7eed",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-19T07:31:39.407Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "42% of websites that accepted \"Reject all\" still loaded trackers",
+          "Expanding our safeguards on AI research",
+          "Anna's Archive Torrent Swarm Triage"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "The irony behind Anna's Archive shutdown",
+          "Three bugs in Anthropic's verified Rattle parser",
+          "What code looks like when you're blind"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          ".xxx",
+          "Dune:_Part_Three",
+          "Avengers:_Secret_Wars"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "324560d8ee0031710afec90ffbb61c34e7813fade9145ff44d4a44b3f159b6c0",
+  "prev": "5bc77c43bb03e2e64ccf2ed552d9cd0328d7542efa8a6e4b7138384631a5ccc6",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "68ac2d05e33edabe793200e0ce47d90e91d2b1dfe65ef9a7a53700509450eb9f"
+}
