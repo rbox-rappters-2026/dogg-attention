@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 532,
+  "utc": "2026-12-19T21:35:14.826Z",
+  "payload": {
+    "tick": 3037,
+    "tick_frame": "77f9feb9a431b88e64d61a000ae98c1762d1099420713970b4ad6fe01a9b81a1",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-19T21:35:14.826Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+          "Brilliant computer chip Diné weaving",
+          "What code looks like when you're blind"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "What code looks like when you're blind",
+          "Three bugs in Anthropic's verified Rattle parser",
+          "Now you can change GNOME default terminal"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          ".xxx",
+          "Dune:_Part_Three",
+          "Avengers:_Secret_Wars"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "0279d328fbd688f9594270f3c9c07713bbe7c399d37bf2601e110418534b07fd",
+  "prev": "d8108f0aad4e188dd9b77187dd1e0f739e0ec3739bca2fd04fa224bad6662156",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "488680e640ca9744a35a31ece415ae41a6dd2a7b80b510f10aac7ff37c37b448"
+}
