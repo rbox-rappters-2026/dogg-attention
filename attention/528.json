@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 528,
+  "utc": "2026-12-19T01:55:31.091Z",
+  "payload": {
+    "tick": 3033,
+    "tick_frame": "7ad4bc15f4a1abdd705caf44aca4133768cbe0b4791df10bd8373dd65e455c74",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-19T01:55:31.091Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Three bugs in Anthropic's verified Rattle parser",
+          "Anna's Archive Torrent Swarm Triage",
+          "Muse Glimmer 1.5"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "The irony behind Anna's Archive shutdown",
+          "Three bugs in Anthropic's verified Rattle parser",
+          "What code looks like when you're blind"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "5bc77c43bb03e2e64ccf2ed552d9cd0328d7542efa8a6e4b7138384631a5ccc6",
+  "prev": "d003b97cd16bd0100de8d9c21b7dd3cbb2a62fcf29a6e1b17c41a1e389098384",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "22ff0f6babadacb51da807dd932d94cd502b2d125c667a77f23388e3416b6488"
+}
