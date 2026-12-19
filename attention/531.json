@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 531,
+  "utc": "2026-12-19T18:08:27.176Z",
+  "payload": {
+    "tick": 3036,
+    "tick_frame": "d379a169fa14030af199f8e1130ba5d8287e64295e11649bced3b74d06912039",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-19T18:08:27.176Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Mitnc – MIT for everyone except Anthropic license",
+          "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+          "Anthropic is becoming one of the greatest threats to scientific freedom"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "What code looks like when you're blind",
+          "Three bugs in Anthropic's verified Rattle parser",
+          "The irony behind Anna's Archive shutdown"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          ".xxx",
+          "Dune:_Part_Three",
+          "Avengers:_Secret_Wars"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "d8108f0aad4e188dd9b77187dd1e0f739e0ec3739bca2fd04fa224bad6662156",
+  "prev": "ddc43b05e179f8d26d22456df91a6ea8626e2627ddd558cc472c9e78f4842a18",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "2a4227e0577718f7b26b3d583d5875459afaabd2cb98448e20a74085fc14d08b"
+}
