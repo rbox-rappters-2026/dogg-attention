@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 534,
+  "utc": "2026-12-20T05:55:54.229Z",
+  "payload": {
+    "tick": 3040,
+    "tick_frame": "a32ea2a6c7a7d9082bcc5daec826ec0eb40788f22fb98c674c3825e3c975ee1f",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-20T05:55:54.229Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "What code looks like when you're blind",
+          "Are we over Electron yet?",
+          "Three bugs in Anthropic's verified Rattle parser"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "aa1cc0a6e5768e2fbff683ae549191bb2c977f7a3ee310a1984aeb399e0b99c0",
+  "prev": "6cc2462075d6b451e469a3ee8371e3d2456c022a4b681eb0436f4c0b15c93ad7",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "3f4eb6b80b95273645a0f2768d61b7647e718448aaa95890fa2416fedb7ca817"
+}
