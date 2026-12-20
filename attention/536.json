@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 536,
+  "utc": "2026-12-20T16:56:54.524Z",
+  "payload": {
+    "tick": 3042,
+    "tick_frame": "aa30d544a724960b39a4cd33782e9b4eed2b98a68ace9ae2055ee43740d9a4fd",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-20T16:56:54.524Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Block Anthropic traffic from your websites",
+          "Show HN: A web browser for going down rabbit holes",
+          "TypeScript's new Content Mapper API is a big deal"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Adobe Must Die",
+          "The idea was so cool, I just had to try it",
+          "Ruby 4.1 Is the Most Memory Efficient Version of Ruby"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "bb34c73d977ae3e9d3e8f2ed27ec389ecb4e3b3d48bce3ec3e1b2ace21b369f2",
+  "prev": "35290ee741b7cfe535414afbe052bb6066df22c72abc1f4b2e6dbc1fd0ee87ad",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "929c2d97dcaef71f8b1eb3b71f907247bd66841c26df3470c96208a9e37ff8ab"
+}
