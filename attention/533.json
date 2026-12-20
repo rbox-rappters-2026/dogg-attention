@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 533,
+  "utc": "2026-12-20T00:31:26.404Z",
+  "payload": {
+    "tick": 3039,
+    "tick_frame": "bdf96fd8c23fee5519ceb670879a7916a694883093bd4c057742578396c1ea7b",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-20T00:31:26.404Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Don't Pay Claude API Rates",
+          "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "What code looks like when you're blind"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "What code looks like when you're blind",
+          "Are we over Electron yet?",
+          "Three bugs in Anthropic's verified Rattle parser"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "6cc2462075d6b451e469a3ee8371e3d2456c022a4b681eb0436f4c0b15c93ad7",
+  "prev": "0279d328fbd688f9594270f3c9c07713bbe7c399d37bf2601e110418534b07fd",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "f8466a872bb8012d25d56eba51bc7a5afb43808549c866b4a02a452faf066628"
+}
