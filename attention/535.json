@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 535,
+  "utc": "2026-12-20T11:48:07.656Z",
+  "payload": {
+    "tick": 3041,
+    "tick_frame": "f68afe0de1d97d99ceadf44e304b9c6e979745293be51786a1bdc583d3c8f3cd",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-20T11:48:07.656Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Show HN: A web browser for going down rabbit holes",
+          "TypeScript's new Content Mapper API is a big deal",
+          "We Still Need to Memorise"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Adobe Must Die",
+          "Are we over Electron yet?",
+          "What code looks like when you're blind"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "35290ee741b7cfe535414afbe052bb6066df22c72abc1f4b2e6dbc1fd0ee87ad",
+  "prev": "aa1cc0a6e5768e2fbff683ae549191bb2c977f7a3ee310a1984aeb399e0b99c0",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "cb92abc74ca2588023c203b04c731e815d46ac758aa42d92f5c7da13d34cd2de"
+}
