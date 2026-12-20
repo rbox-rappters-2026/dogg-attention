@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 538,
+  "utc": "2026-12-20T23:47:46.876Z",
+  "payload": {
+    "tick": 3044,
+    "tick_frame": "d2d7eb0cded1e8c64554044802cb93fd8a310252844684fa9e0ca754e84df7b5",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-20T23:47:46.876Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "I got a live feed of everyone's Gemini chat titles",
+          "Mistral 5 Architecture Notes",
+          "Ask HN: What are your predictions for 2027?"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Adobe Must Die",
+          "The idea was so cool, I just had to try it",
+          "We have protobuf at home"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "7998c1c4cc87f0963ebf9a4770325914b4bb81a0a4eb59565ef2aa7f0a9cca7b",
+  "prev": "bae85effb61d07cca2e230e41ebc09cf72bce21f1131d59a4d3763d2bfda3d72",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "32c0a7f01fafb7a02e5a5ce35a849a439a4756dc45c13d11ba8f899db8fadfbc"
+}
