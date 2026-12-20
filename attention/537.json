@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 537,
+  "utc": "2026-12-20T20:30:02.968Z",
+  "payload": {
+    "tick": 3043,
+    "tick_frame": "105cb9b824cb527f395e3ed2094506ba34230e3665fa2629f6d46ec3675dcae5",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-20T20:30:02.968Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "3FS: High Performance Distributed Filesystem",
+          "Mistral 5 Architecture Notes",
+          "A 17 year old macOS bug"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Adobe Must Die",
+          "The idea was so cool, I just had to try it",
+          "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "bae85effb61d07cca2e230e41ebc09cf72bce21f1131d59a4d3763d2bfda3d72",
+  "prev": "bb34c73d977ae3e9d3e8f2ed27ec389ecb4e3b3d48bce3ec3e1b2ace21b369f2",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "4471eaf66f99eeb95bf95350fdb45aeb581d9da7515263bf9c4e5b50e92c57a6"
+}
