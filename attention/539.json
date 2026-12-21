@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 539,
+  "utc": "2026-12-21T04:25:21.765Z",
+  "payload": {
+    "tick": 3045,
+    "tick_frame": "e2caf43519e95007277e464d47a783d45d7f5b0bb64111449cc8fdf7a90f4487",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-21T04:25:21.764Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Goodbye, Anthropic",
+          "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+          "EY study: 58% employees say checking the output of AI agents takes more effort"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "We have protobuf at home",
+          "The idea was so cool, I just had to try it",
+          "Adobe Must Die"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "ed8f4ff285f63cdcfda1317b95a2604638c81588a23c1bcc4117f55b42c133d3",
+  "prev": "7998c1c4cc87f0963ebf9a4770325914b4bb81a0a4eb59565ef2aa7f0a9cca7b",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "d046151ca2914f9848594b54b5c78c2b412a463f5155ea51fb38329392e351df"
+}
