@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 541,
+  "utc": "2026-12-21T21:13:57.442Z",
+  "payload": {
+    "tick": 3047,
+    "tick_frame": "29f22b2a77329a28c0b8261b8fa47f6f5a85d3ebba660acdcba108f0e15fc8ff",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-21T21:13:57.442Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Opus 5.6 and Sonnet 5.6",
+          "Pi Roam",
+          "Don't cancel your subscriptions, open-source your traces"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "I want to write good documentation, how do I become a better technical writer?",
+          "Working on Servo and improving the web platform for everyone",
+          "How well does your favorite database simplify a WHERE filter?"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Bigg_Boss_(Hindi_TV_series)_season_20",
+          "Wikipedia:Featured_pictures",
+          "Dune:_Part_Three",
+          "Avengers:_Secret_Wars"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "0764ba555244a2c892b5449e9722ca1a412076830d4f101419210703946d2cbc",
+  "prev": "e09ad6f06a968292a5ccc0b517e22ff4178a083db58e86cfb670043e6a682669",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "9496cd6d73b3ffce864216cd564111324d56ad11ec4a3c7a7b4235fba9d93a57"
+}
