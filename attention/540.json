@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 540,
+  "utc": "2026-12-21T12:12:06.621Z",
+  "payload": {
+    "tick": 3046,
+    "tick_frame": "26a8732ffb1a1e81e23f520e910f8e21927eba4064b07cf94e3c125e09dff61a",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-21T12:12:06.621Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Working on Servo and improving the web platform for everyone",
+          "Formal Methods Theater",
+          "To Anthropic: \"Not a great way for paying back what you learned from others\""
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "We have protobuf at home",
+          "yubikey-agent, Now with Post-Quantum SSH Keys",
+          "I want to write good documentation, how do I become a better technical writer?"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "e09ad6f06a968292a5ccc0b517e22ff4178a083db58e86cfb670043e6a682669",
+  "prev": "ed8f4ff285f63cdcfda1317b95a2604638c81588a23c1bcc4117f55b42c133d3",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "ef92e8ffef8271564d17fa65470c8f40e290755512970439cacd093fea6f57c1"
+}
