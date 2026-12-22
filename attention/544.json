@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 544,
+  "utc": "2026-12-22T17:25:28.388Z",
+  "payload": {
+    "tick": 3050,
+    "tick_frame": "9a076f25277231eaa2189b2f7cdc7293a45e8b749382612decd198fa4a0de29e",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-22T17:25:28.388Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Mistral Discovery: Frontier AI in the hands of scientists",
+          "Endometriosis: A Cancer-Like Phenomenon",
+          "Claude won't finish an XSS audit on my own website without “Defense Access”"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "AI in programming languages theory: a position paper",
+          "Apple has a private CSS property to add Liquid Glass effects to web content",
+          "The Death of Flash"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Frankie_Valli",
+          "Wikipedia:Featured_pictures",
+          "Lance_Henriksen",
+          "Dune:_Part_Three"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "e19729752b1af4009768ba9d12c824f1b54b4460dcfef4512d37b5396466820b",
+  "prev": "4703a8e99ffecb22e0b526d272692c0bbdfd188544d771251d1c882a2e3fc9c0",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "bf255becb90ed8f939ac55c7d796161ae417e91fdec89aaaf4fb1787a8bddada"
+}
