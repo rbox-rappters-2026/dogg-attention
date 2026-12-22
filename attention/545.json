@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 545,
+  "utc": "2026-12-22T22:18:15.855Z",
+  "payload": {
+    "tick": 3051,
+    "tick_frame": "690902dbdcc583331b0f2949beb7cf1c8ea28e9aa78ff146eb96800af3c7610f",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-22T22:18:15.854Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Starship Caught",
+          "OpenRouter Introduces \"Verified ZDR\"",
+          "Mistral Discovery: Frontier AI in the hands of scientists"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "AI in programming languages theory: a position paper",
+          "The Rising Cost of Securing hyper",
+          "Apple has a private CSS property to add Liquid Glass effects to web content"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Frankie_Valli",
+          "Wikipedia:Featured_pictures",
+          "Lance_Henriksen",
+          "Dune:_Part_Three"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "e851fe3413c465d35e3ff0dace1b3d973b5bc845c0aab304c71d09a02185abb1",
+  "prev": "e19729752b1af4009768ba9d12c824f1b54b4460dcfef4512d37b5396466820b",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "95c33ed475fab49666a7805ca93b4464a0e0c052c87a8f2a7a5a00a42e7922d2"
+}
