@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 542,
+  "utc": "2026-12-22T02:48:38.919Z",
+  "payload": {
+    "tick": 3048,
+    "tick_frame": "d3e49c99fa530fc2fa31a4134382d053a8d67b46768b2b9b79b9b1c39ee0c929",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-22T02:48:38.919Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Opus 5.6 can't write a tokenizer",
+          "Kimi K3.2 Flash",
+          "Opus 5.6 and Sonnet 5.6"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "I want to write good documentation, how do I become a better technical writer?",
+          "Working on Servo and improving the web platform for everyone",
+          "Lockfree Programming: A Mental Model (2023)"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "54384c363348ec32bc7abe80236d2dc4f5faf7dd3e806df89ff6bb7fcd81703e",
+  "prev": "0764ba555244a2c892b5449e9722ca1a412076830d4f101419210703946d2cbc",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "c24ce2b1cdefea5c5922277be13262880f09f6b9e97ecbd574cf7dbf530b64d7"
+}
