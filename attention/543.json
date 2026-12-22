@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 543,
+  "utc": "2026-12-22T09:53:34.337Z",
+  "payload": {
+    "tick": 3049,
+    "tick_frame": "5560c62b30d16117bde7d9eaf082338f04236283cf912a9002d26eea25e7cf4b",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-22T09:53:34.337Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "\"I can't give you that tokenizer\"",
+          "DeepSeek prices may be causing Anthropic to influence government regulations"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Apple has a private CSS property to add Liquid Glass effects to web content",
+          "The Death of Flash",
+          "I want to write good documentation, how do I become a better technical writer?"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Frankie_Valli",
+          "Wikipedia:Featured_pictures",
+          "Lance_Henriksen",
+          "Dune:_Part_Three"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "4703a8e99ffecb22e0b526d272692c0bbdfd188544d771251d1c882a2e3fc9c0",
+  "prev": "54384c363348ec32bc7abe80236d2dc4f5faf7dd3e806df89ff6bb7fcd81703e",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "c9150435781dd75a648fc174b958ac0ebc5386450e00184d22b8573ed010ecd6"
+}
