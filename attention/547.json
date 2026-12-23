@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 547,
+  "utc": "2026-12-23T09:38:44.065Z",
+  "payload": {
+    "tick": 3053,
+    "tick_frame": "4fb23f2eb31a28d7e1ea79bee7405b4820463a56e4313825398ac72524b0122a",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-23T09:38:44.065Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Moonshot Kimi 3.2 Flash",
+          "Starship Caught",
+          "UTM 5 brings snapshots and disposable VMs to Apple Virtualization"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "The Rising Cost of Securing hyper",
+          "AI in programming languages theory: a position paper",
+          "Spritely Goblins v0.19.0: End-to-end encrypted relays"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          "Tommy_DeVito_(American_football)",
+          "Dune:_Part_Three",
+          ".xxx"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "622b2bc1c6140ea67a80769807797810d0afc6f2fe79a3b06435d38b833505f5",
+  "prev": "870602444c13f54a2704c92bedaaacf77e4825ace061159a3126dfcc6aeee632",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "9881c018db93732defdff254ca1c50f68e463725274416d297ed097fdcf3834f"
+}
