@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 546,
+  "utc": "2026-12-23T02:45:19.094Z",
+  "payload": {
+    "tick": 3052,
+    "tick_frame": "71def51d62b3c1436f85e4ac6bd3f6ac196dd5d520f26aad2e6e1b446b1ff502",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-23T02:45:19.094Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Starship Caught",
+          "Tell HN: Upvote interesting stories on /newest",
+          "Mistral Discovery: Frontier AI in the hands of scientists"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "The Rising Cost of Securing hyper",
+          "AI in programming languages theory: a position paper",
+          "Spritely Goblins v0.19.0: End-to-end encrypted relays"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "870602444c13f54a2704c92bedaaacf77e4825ace061159a3126dfcc6aeee632",
+  "prev": "e851fe3413c465d35e3ff0dace1b3d973b5bc845c0aab304c71d09a02185abb1",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "4d9460913a53a8cff1fd969e9188553bf9717c3fc0c51d7f45c3c10c23ca858e"
+}
