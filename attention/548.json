@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 548,
+  "utc": "2026-12-23T17:03:16.437Z",
+  "payload": {
+    "tick": 3054,
+    "tick_frame": "e512f9b3641af5bba394e1cbdede624b0c6cc91792f7ad86f6552712019e819c",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-23T17:03:16.437Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "Tell HN: Claude Is Stopping My Everything",
+          "Undocumented Hacker News Features"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Please just email me security reports",
+          "The Rising Cost of Securing hyper",
+          "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          "Tommy_DeVito_(American_football)",
+          "Dune:_Part_Three",
+          ".xxx"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "ba418977bbbf88942482781fdc8cc4f7de875358a31fc4069e23b71262c73b08",
+  "prev": "622b2bc1c6140ea67a80769807797810d0afc6f2fe79a3b06435d38b833505f5",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "c64750eb33d2a0a99b739bfccda74b913f7b44716caf6be73d2a36f6bca9ca79"
+}
