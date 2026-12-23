@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 549,
+  "utc": "2026-12-23T22:02:53.653Z",
+  "payload": {
+    "tick": 3055,
+    "tick_frame": "52bdb7d248945bfcf61b51c0e763e02dcfe88fd2c86d4a4ab1f1b1fca90f8550",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-23T22:02:53.653Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Shellvetica",
+          "Show HN: Tracking HN sentiment on AI labs and their models",
+          "We are entering the software singularity"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "What the hell happened to SkyMall's IP addresses?",
+          "Please just email me security reports",
+          "Radicle 1.11.0"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          "Tommy_DeVito_(American_football)",
+          "Dune:_Part_Three",
+          ".xxx"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "573960d511131a05e24f7a0aa09896e992bbd2224343962f1ca28e55aac2fda5",
+  "prev": "ba418977bbbf88942482781fdc8cc4f7de875358a31fc4069e23b71262c73b08",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "cde87f980a311e21e1b9a13713b89ff50cd951ccc88f866a6720103957a3014c"
+}
