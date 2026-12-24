@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 551,
+  "utc": "2026-12-24T09:54:43.657Z",
+  "payload": {
+    "tick": 3057,
+    "tick_frame": "a85e54b0be92a73f0872f8ccc0c9d91a0f40fa3cff1e54ca8545f233055b1581",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-24T09:54:43.657Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+          "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
+          "Shellvetica"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "What the hell happened to SkyMall's IP addresses?",
+          "The Shellvetica Font Operating System",
+          "Radicle 1.11.0"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Clint_Eastwood",
+          "Clint_Eastwood_filmography",
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          ".xxx"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "9907297e34919967bdcb0bc3375877989321bd0317acff421672ce8d445ca7b4",
+  "prev": "fe8fb37464af4a37373f8b8382b39ebd85d0d8c9c01e5bd958e1e32dfcdd17eb",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "d2515f965cb47e4d98d6308a08edefa72985f9b4fe8be02fc776a6dceb57437e"
+}
