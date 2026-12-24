@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 550,
+  "utc": "2026-12-24T02:52:28.311Z",
+  "payload": {
+    "tick": 3056,
+    "tick_frame": "44eeadee983bb95a7b85df9a77a823d813abd83b9ab959d588b6a1908e76eb16",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-24T02:52:28.311Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "We are entering the software singularity",
+          "Shellvetica",
+          "A Sonnet for Another Machine"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "What the hell happened to SkyMall's IP addresses?",
+          "The Shellvetica Font Operating System",
+          "Radicle 1.11.0"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "fe8fb37464af4a37373f8b8382b39ebd85d0d8c9c01e5bd958e1e32dfcdd17eb",
+  "prev": "573960d511131a05e24f7a0aa09896e992bbd2224343962f1ca28e55aac2fda5",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "d49bd39457e5476fabb44608f78fcc5534adcf4fecee38e9601d57ca586f2b78"
+}
