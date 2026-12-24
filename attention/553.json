@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 553,
+  "utc": "2026-12-24T22:07:06.388Z",
+  "payload": {
+    "tick": 3059,
+    "tick_frame": "2939b7cff69a704ee6be66fa8f9416387e06b149a0056f7c5a6472e5dfc86b78",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-24T22:07:06.388Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "Open-source AI backers are organizing for a Washington fight",
+          "Getting Started with Open Models"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Happy Holidays to you and all of your folks",
+          "Futhark 1.0 released",
+          "backdoor in upstream anacron since Dec 2025"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Clint_Eastwood",
+          "Clint_Eastwood_filmography",
+          "Avengers:_Doomsday",
+          "Wikipedia:Featured_pictures",
+          ".xxx"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "51e0ba1144ab5b0440b01d3360aea7929a70b8236cc6bac21e956d253847a380",
+  "prev": "721df454fa406e71d6a766cb9bcfaba8b26974a14fd08ed6568d439d9d8d8cc6",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "a306b1b872b70c05be40b594170c70c31e57d965f298b084bca95435408ba58d"
+}
