@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 554,
+  "utc": "2026-12-25T02:42:37.670Z",
+  "payload": {
+    "tick": 3060,
+    "tick_frame": "59b1de948661ff441926c6542be0d4a29619cb04c8fcbbb10bcd7b06134dc520",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-25T02:42:37.670Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Open-source AI backers are organizing for a Washington fight",
+          "Getting Started with Open Models",
+          "Backdoor in upstream anacron since Dec 2025"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "backdoor in upstream anacron since Dec 2025",
+          "Happy Holidays to you and all of your folks",
+          "Futhark 1.0 released"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "616567ea2eb16fbeec72b8560707ab295aba78a429a0ed27653c9d91c912cd53",
+  "prev": "51e0ba1144ab5b0440b01d3360aea7929a70b8236cc6bac21e956d253847a380",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "f233f2244ce8ebc40717e993d5c255dfedf734f6e68a720818458b6f5800d1f9"
+}
