@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 557,
+  "utc": "2026-12-25T22:04:04.312Z",
+  "payload": {
+    "tick": 3063,
+    "tick_frame": "05cd3bcc7f3634d8b21fbc6512a010905beeb80ef5f73268f56016811c83cc63",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-25T22:04:04.312Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Freenet 1.0",
+          "I Built a Ruby Compiler",
+          "/visualize (open-source skill to visualize anything)"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "The Grug Brained AI-Developer: An LLM appendix",
+          "backdoor in upstream anacron since Dec 2025",
+          "Happy Holidays to you and all of your folks"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Clint_Eastwood",
+          ".xxx",
+          "King_(2026_film)",
+          "Wikipedia:Featured_pictures",
+          "Avengers:_Doomsday"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "e55d868e52d7d016e876fea3924952635410637313d504ac72451dd16f32d0e7",
+  "prev": "602f4acbd4454f54f9436aa66205b2dd53c3beda47efd3920c3a969aa1e88e35",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "86e1617a3884d45ec11394f4381f4a9464e35896d93fd4b136c43ce408ce352c"
+}
