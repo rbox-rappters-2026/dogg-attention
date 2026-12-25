@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 555,
+  "utc": "2026-12-25T09:57:16.015Z",
+  "payload": {
+    "tick": 3061,
+    "tick_frame": "e3a6b7bf84e2d767503dd5ae4552547011fca8225283a1074c9c85d495357e2e",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-25T09:57:16.015Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Open-source AI backers are organizing for a Washington fight",
+          "Opus had silently removed full protein sequences from our mutation SFT data",
+          "Getting Started with Open Models"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "backdoor in upstream anacron since Dec 2025",
+          "Happy Holidays to you and all of your folks",
+          "I Got an E-Ink Keychain Thing"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Clint_Eastwood",
+          ".xxx",
+          "King_(2026_film)",
+          "Wikipedia:Featured_pictures",
+          "Avengers:_Doomsday"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "a07f9d8bc31d76a70c2b17a659b983ddfb5167805802734a692ece2698616c3e",
+  "prev": "616567ea2eb16fbeec72b8560707ab295aba78a429a0ed27653c9d91c912cd53",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "00eea03e52226699086775ef8db8d6876de73fd4988881f92f2bae83446c4641"
+}
