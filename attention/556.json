@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 556,
+  "utc": "2026-12-25T17:09:43.953Z",
+  "payload": {
+    "tick": 3062,
+    "tick_frame": "0347e50d602e48a3559a5bfa6a1a2b26b4e6f5d4be5f80dffdbd0a9d5125697a",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-25T17:09:43.953Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Found a backdoor on my NixOS laptop",
+          "The Grug Brained Developer (2022)",
+          "Inference Cooperative is AI under users' control"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "backdoor in upstream anacron since Dec 2025",
+          "Happy Holidays to you and all of your folks",
+          "I Got an E-Ink Keychain Thing"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Clint_Eastwood",
+          ".xxx",
+          "King_(2026_film)",
+          "Wikipedia:Featured_pictures",
+          "Avengers:_Doomsday"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "602f4acbd4454f54f9436aa66205b2dd53c3beda47efd3920c3a969aa1e88e35",
+  "prev": "a07f9d8bc31d76a70c2b17a659b983ddfb5167805802734a692ece2698616c3e",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "dc233593706ecda05883ff66c956971a3f69708e68ad6d6ed32bd8f19e47827b"
+}
