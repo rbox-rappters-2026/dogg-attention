@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 560,
+  "utc": "2026-12-26T15:51:07.742Z",
+  "payload": {
+    "tick": 3066,
+    "tick_frame": "47c829a405eb09ceb01e120f60ef568da32167078216bedc723d2d62a04600f3",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-26T15:51:07.742Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+          "We are investigating a security incident affecting the Gem platform",
+          "Simpler, Faster, Alternative to Nix"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Publishing Git repos with a static site generator",
+          "Freenet 1.0",
+          "The Grug Brained AI-Developer: An LLM appendix"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          ".xxx",
+          "Dhurandhar",
+          "Avatar:_Fire_and_Ash",
+          "Google_Chrome",
+          "Wikipedia:Featured_pictures"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "17e538c35c3000b1d64133f58c595fef877afa0d9d2291f04dbe9d8655357bf8",
+  "prev": "05b924e212fcf22b4270493b18dcb29e2b9fc30006f3a0f489fedc5a19f7e2cc",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "b9376fc4481d4fcf34abf767da81f9f24952b919a432ed60e42de0b4930b898d"
+}
