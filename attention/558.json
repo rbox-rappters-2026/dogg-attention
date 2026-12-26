@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 558,
+  "utc": "2026-12-26T02:31:01.681Z",
+  "payload": {
+    "tick": 3064,
+    "tick_frame": "8ba5093b40f0bf594b65eb3ef2132611d9a5c5098c20db1d0b65163a16dacf53",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-26T02:31:01.681Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Freenet 1.0",
+          "Dolphin Progress Release 2612",
+          "Ask HN: What fiction books have you been reading in 2026?"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "The Grug Brained AI-Developer: An LLM appendix",
+          "backdoor in upstream anacron since Dec 2025",
+          "My vibe-coded Go WiFi supplicant gets me online"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          ".xxx",
+          "Dhurandhar",
+          "Avatar:_Fire_and_Ash",
+          "Google_Chrome",
+          "Wikipedia:Featured_pictures"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "40153959e99461d9ff8c311daff2d7362dd9b64e36b1fae0aa36e5baae708c11",
+  "prev": "e55d868e52d7d016e876fea3924952635410637313d504ac72451dd16f32d0e7",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "27011257afae87b3c006cee319e60e19dc0c38589e99af373df788c170b551bd"
+}
