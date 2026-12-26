@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 561,
+  "utc": "2026-12-26T19:57:13.741Z",
+  "payload": {
+    "tick": 3067,
+    "tick_frame": "2a11bbe0917103b178a6fc4f6bfbe384ee0411cfab8e43288a5580e05426570c",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-26T19:57:13.741Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "Pill designed to remove radioactive metals well tolerated in first human trial",
+          "Tell HN: Everyone is building something and no one is using anything"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Publishing Git repos with a static site generator",
+          "Glibc cbrt is not monotonic",
+          "Freenet 1.0"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          ".xxx",
+          "Dhurandhar",
+          "Avatar:_Fire_and_Ash",
+          "Google_Chrome",
+          "Wikipedia:Featured_pictures"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "9b9015b53dd0e82136b509531b4077986f2bc682c72694647e8a6bb39d4ed628",
+  "prev": "17e538c35c3000b1d64133f58c595fef877afa0d9d2291f04dbe9d8655357bf8",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "a4b6f3c85109d9f707925cb77edfb79feba994d580a57d941723bb8f0750f2d6"
+}
