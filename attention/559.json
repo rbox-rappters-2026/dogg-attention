@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 559,
+  "utc": "2026-12-26T09:29:20.043Z",
+  "payload": {
+    "tick": 3065,
+    "tick_frame": "e796b67a5c6c92e549727827c0c9b10557a9e92567e471cd79241889e6a01e72",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-26T09:29:20.043Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Freenet 1.0",
+          "Ask HN: What fiction books have you been reading in 2026?",
+          "Abandonment of safe medical advice by LLMs under patient resistance"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "The Grug Brained AI-Developer: An LLM appendix",
+          "Freenet 1.0",
+          "backdoor in upstream anacron since Dec 2025"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          ".xxx",
+          "Dhurandhar",
+          "Avatar:_Fire_and_Ash",
+          "Google_Chrome",
+          "Wikipedia:Featured_pictures"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "05b924e212fcf22b4270493b18dcb29e2b9fc30006f3a0f489fedc5a19f7e2cc",
+  "prev": "40153959e99461d9ff8c311daff2d7362dd9b64e36b1fae0aa36e5baae708c11",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "20a2606a126996e050702592a79c95b0d2f336a3d12517a9a6d5ebee0794b931"
+}
