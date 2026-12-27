@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 564,
+  "utc": "2026-12-27T09:53:07.397Z",
+  "payload": {
+    "tick": 3070,
+    "tick_frame": "ca9f5dea22cbdcdede930741f24142c486a6d10dab392e5b7576e15530c1b772",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-27T09:53:07.397Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Dav1d 1.6.0 Concorde",
+          "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "Filling arbitrary shapes with non-overlapping procedural floral patterns"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+          "Publishing Git repos with a static site generator",
+          "Glibc cbrt is not monotonic"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "King_(2026_film)",
+          "Harry_Potter_(TV_series)",
+          "Wikipedia:Featured_pictures",
+          ".xxx",
+          "Avengers:_Doomsday"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "e8387d467992987b2ed609ce0ccca354eddc5e158d9643a284cd0fc8f8a021af",
+  "prev": "7dc1a59e028a443fe1b13367d6defdfa7a281e206081ede4766c5e580558c219",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "90a35d34d52caee0a97fa89e6d4d72d39d942be7aceefa542bbfdc493353ff88"
+}
