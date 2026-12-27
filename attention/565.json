@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 565,
+  "utc": "2026-12-27T16:49:29.946Z",
+  "payload": {
+    "tick": 3071,
+    "tick_frame": "1601b1792cac02ce0928309d017a7bf858571457a61026f57067eaba3c2f9f21",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-27T16:49:29.946Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+          "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "Tinyapps.org: catalog of <1.44MB software for Windows and Mac"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Asahi Linux Progress Report: Linux 7.4",
+          "\"Goodbye, World!\" A funeral for coding",
+          "conflagrate.software"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "King_(2026_film)",
+          "Harry_Potter_(TV_series)",
+          "Wikipedia:Featured_pictures",
+          ".xxx",
+          "Avengers:_Doomsday"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "944b7a0a79b0cedb4efa5b350b735f343476aa828338ed0f58c27e87b78662b1",
+  "prev": "e8387d467992987b2ed609ce0ccca354eddc5e158d9643a284cd0fc8f8a021af",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "c2e984d9c641ef832cc8ea3ebb5469da801b0adf9f89c88031b6393608041830"
+}
