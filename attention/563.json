@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 563,
+  "utc": "2026-12-27T02:46:53.033Z",
+  "payload": {
+    "tick": 3069,
+    "tick_frame": "2cfc2b071f56b4160eb0e97a2c38ad223c91894f98e6e5ed97e63b9fcfdbc0f4",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-27T02:46:53.033Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "Is buffer overflow detection already clean in Qwen3-32B?",
+          "UK Pirate Radio – Archive of British pirate radio stations"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Publishing Git repos with a static site generator",
+          "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+          "Glibc cbrt is not monotonic"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "7dc1a59e028a443fe1b13367d6defdfa7a281e206081ede4766c5e580558c219",
+  "prev": "635b6f77c263369583356fd4ea07c7260bb3f1ca5992e62234bdcf52e0add269",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "76320b5c0f3b1991f0db5b218f6a4d8fc9a0e6d0b18368824097012aa3d8321a"
+}
