@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 566,
+  "utc": "2026-12-27T21:15:57.574Z",
+  "payload": {
+    "tick": 3072,
+    "tick_frame": "21134b2429bc2ca10966f5fd31cec387ee8c2a4ae5a22e19309b1c0c24bf038c",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-27T21:15:57.574Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "JSON Huang: an algorithm for parsing JSON on GPUs",
+          "Pulling Up the Ladder, Locking Down the Future",
+          "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "\"Goodbye, World!\" A funeral for coding",
+          "Asahi Linux Progress Report: Linux 7.4",
+          "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "King_(2026_film)",
+          "Harry_Potter_(TV_series)",
+          "Wikipedia:Featured_pictures",
+          ".xxx",
+          "Avengers:_Doomsday"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "ca43247a986185dedf6a4ba6d64d4eb94e57012660194a8b692605c8f2120344",
+  "prev": "944b7a0a79b0cedb4efa5b350b735f343476aa828338ed0f58c27e87b78662b1",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "3fd857ef3b0b96dbe5a1b3b26e781d650f6b0c1759f89ea467128c73d787065b"
+}
