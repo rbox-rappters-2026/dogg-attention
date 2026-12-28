@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 569,
+  "utc": "2026-12-28T19:49:49.179Z",
+  "payload": {
+    "tick": 3075,
+    "tick_frame": "575ea46f25593f461a46ac553a759be6bc7d129a1be3d75142099e062839188b",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-28T19:49:49.178Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Claymation with Three.js",
+          "Major breach of Ansible's official registry",
+          "OpenSSH 10.7"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Insecure RSA Keys in China's Passport-issuing certificates",
+          "30 years on Linux, and where I'm going from there",
+          "youre telling me a QR coded this?"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          ".xxx",
+          "Wikipedia:Featured_pictures",
+          "King_(2026_film)",
+          "Avengers:_Doomsday",
+          "Harry_Potter_(TV_series)"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "c812cc96a51312f2d3e191b2a17ecfe7a9a2e0f2af931e38c7436c6e33262edb",
+  "prev": "d29255d565b04ecb6b99864d7601112d604dacfe779bbcc8d2dfbe1b2b186646",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "a4e0a2b51603b7f4dc9d20fd40cb864a64b11b24f1920c36dde1486197118015"
+}
