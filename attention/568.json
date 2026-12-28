@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 568,
+  "utc": "2026-12-28T08:46:01.465Z",
+  "payload": {
+    "tick": 3074,
+    "tick_frame": "9f770e44b4d86e6a8115fcc49f19f0e2373709d79b4c8bec5a23452b721f7646",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-28T08:46:01.465Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Writing Leads to Thinking",
+          "M4 Max on Linux: up to 2.8× the battery life",
+          "Pulling up the ladder, locking down the future"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "\"Goodbye, World!\" A funeral for coding",
+          "Dither Programming Language",
+          "Windows 3.1 source code leaked"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          ".xxx",
+          "Wikipedia:Featured_pictures",
+          "King_(2026_film)",
+          "Avengers:_Doomsday",
+          "Harry_Potter_(TV_series)"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "d29255d565b04ecb6b99864d7601112d604dacfe779bbcc8d2dfbe1b2b186646",
+  "prev": "65078916ca7ecb75316021038002cbcc91328cae4ba346e0e607b30078207362",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "324545e513d224e66cdd3ffb7d3febed18c81196220037d0fb75195242a3f2c6"
+}
