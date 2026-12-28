@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 567,
+  "utc": "2026-12-28T01:29:06.857Z",
+  "payload": {
+    "tick": 3073,
+    "tick_frame": "0ae6a3dab8775803c8a4ef913c659d6647dbdd2bf95839a3758c28282666f3fa",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-28T01:29:06.857Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "M4 Max on Linux: up to 2.8× the battery life",
+          "Pulling up the ladder, locking down the future",
+          "JSON Huang: an algorithm for parsing JSON on GPUs"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "\"Goodbye, World!\" A funeral for coding",
+          "Asahi Linux Progress Report: Linux 7.4",
+          "Windows 3.1 source code leaked"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "65078916ca7ecb75316021038002cbcc91328cae4ba346e0e607b30078207362",
+  "prev": "ca43247a986185dedf6a4ba6d64d4eb94e57012660194a8b692605c8f2120344",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "d69023709b1a71c2d44a0820d4d98a8e8bb192519b2fd41ab4d58f14177abc75"
+}
