@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 572,
+  "utc": "2026-12-29T18:34:07.193Z",
+  "payload": {
+    "tick": 3079,
+    "tick_frame": "2e31f0c4b68e26dbf867be071f5b6c0c92a8b66fb0db94d452e38769ff0e519b",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-29T18:34:07.193Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "Europe's Electricity, Live",
+          "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Linux man-pages are no longer maintained due to lack of funding",
+          "Why is everyone excited to be unemployed?",
+          "The next wave of software innovation will come from removing layers"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          ".xxx",
+          "Avengers:_Doomsday",
+          "King_(2026_film)",
+          "Cuba"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "983ac8fa7bc0476b1b9d4a28614f411b61683236d0b42a4514138a850fe19511",
+  "prev": "be2b9f55fceeede60eef5c008fb71bfe521e2633a41873d81d0e8d5b8acfb63e",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "1cdf36abe62c0706a7462760e1181d754575a4c9e8aabc34aaff181547251979"
+}
