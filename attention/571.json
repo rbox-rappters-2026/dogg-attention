@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 571,
+  "utc": "2026-12-29T10:30:50.889Z",
+  "payload": {
+    "tick": 3077,
+    "tick_frame": "b2ca8dfb1606c319d7be6ea46af7c12c582a5764ac83063e1be2addfcad09e8c",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-29T10:30:50.889Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Removing a fraud prevention test from Claude",
+          "OpenRouter for Uncensored Models",
+          "The Mind of a DeepSeek Engineer"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Linux man-pages are no longer maintained due to lack of funding",
+          "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
+          "Insecure RSA Keys in China's Passport-issuing certificates"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          ".xxx",
+          "Avengers:_Doomsday",
+          "King_(2026_film)",
+          "Cuba"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "be2b9f55fceeede60eef5c008fb71bfe521e2633a41873d81d0e8d5b8acfb63e",
+  "prev": "5f665a953a016f1b228e21262af16023ad258ce95438496d76bd573f1716d85a",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "7078144038d55a97629858e5c8b1a9f7b2c636bf96998c70767309a9792abc6f"
+}
