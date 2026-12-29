@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 570,
+  "utc": "2026-12-29T02:48:22.565Z",
+  "payload": {
+    "tick": 3076,
+    "tick_frame": "489226fea4bc4d6a9f1596371a1aeb34b4da5becb449e375e08ba06ec66395d1",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-29T02:48:22.565Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "Claymation with Three.js",
+          "What will enter the public domain in 2027?",
+          "Time to DeClaude"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Insecure RSA Keys in China's Passport-issuing certificates",
+          "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
+          "Linux man-pages are no longer maintained due to lack of funding"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "5f665a953a016f1b228e21262af16023ad258ce95438496d76bd573f1716d85a",
+  "prev": "c812cc96a51312f2d3e191b2a17ecfe7a9a2e0f2af931e38c7436c6e33262edb",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "60b77864de40b6705ea3cf8344e9870edc573d36167d91b0b0e7fc56562f2a9d"
+}
