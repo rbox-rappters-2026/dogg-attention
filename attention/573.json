@@ -1,0 +1,37 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 573,
+  "utc": "2026-12-30T00:10:23.656Z",
+  "payload": {
+    "tick": 3080,
+    "tick_frame": "b6804cd052bfef6aa0e1625e32ed3034e421367ba4b34f066b04b51ff6f0bdd6",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-30T00:10:23.656Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "A 26-year-old glibc bug that gives you root without a password",
+          "Ask HN: Best short but information dense books?",
+          "Why is everyone making the same game?"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Why is everyone excited to be unemployed?",
+          "Linux man-pages are no longer maintained due to lack of funding",
+          "The next wave of software innovation will come from removing layers"
+        ]
+      }
+    },
+    "sources_failed": [
+      "wiki_trending"
+    ]
+  },
+  "payload_hash": "de0cef24711fd59c58917b1d1309a5ef6b5440ff40e839df74b31ee59b551578",
+  "prev": "983ac8fa7bc0476b1b9d4a28614f411b61683236d0b42a4514138a850fe19511",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "46ebe1e51435b224ec98f9c9b455698ea703eff4c33844a42a3420f5ed97c311"
+}
