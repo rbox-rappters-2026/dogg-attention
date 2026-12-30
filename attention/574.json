@@ -1,0 +1,44 @@
+{
+  "spec": "rapp/1",
+  "kind": "attention.snapshot",
+  "stream_id": "attention:@rbox-rappters-2026/dogg-attention",
+  "seq": 574,
+  "utc": "2026-12-30T06:59:32.535Z",
+  "payload": {
+    "tick": 3081,
+    "tick_frame": "ec160f4f90b6f019118ee4921000239f6105210663fc527f4531fbe2dbbffbb7",
+    "spine": "kody-w/dogg",
+    "fetched_utc": "2026-12-30T06:59:32.535Z",
+    "attention": {
+      "hn_front": {
+        "titles": [
+          "A 26-year-old glibc bug that gives you root without a password",
+          "France's National Assembly website defaced",
+          "Ask HN: Best short but information dense books?"
+        ]
+      },
+      "lobsters_hot": {
+        "titles": [
+          "Why is everyone excited to be unemployed?",
+          "glibc local privilege escalation bug",
+          "The next wave of software innovation will come from removing layers"
+        ]
+      },
+      "wiki_trending": {
+        "articles": [
+          "Wikipedia:Featured_pictures",
+          ".xxx",
+          "Avengers:_Doomsday",
+          "National_Payments_Corporation_of_India",
+          "King_(2026_film)"
+        ]
+      }
+    },
+    "sources_failed": []
+  },
+  "payload_hash": "b1a9e3357aac6c4bb79c76238689a20494a51909f4b3a0997833816fd7bc9a35",
+  "prev": "de0cef24711fd59c58917b1d1309a5ef6b5440ff40e839df74b31ee59b551578",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "d546c719464ad6f5c0c26d8fe68c58e78bbe27e61460b791b18b4ed653b452d9"
+}
